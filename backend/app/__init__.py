@@ -1,0 +1,2 @@
+"""CareerSync AI backend package."""
+
